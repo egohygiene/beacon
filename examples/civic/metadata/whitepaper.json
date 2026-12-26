@@ -1,0 +1,20 @@
+{
+  "title": "Can a reader find the warning?",
+  "subtitle": "A Massachusetts consumer education review",
+  "author": [
+    "Beacon example project"
+  ],
+  "abstract": "A discussion draft for testing the accessibility and comprehension of existing materials. No agency endorsement or submission.",
+  "date": "2026-12-26",
+  "version": "0.1.0",
+  "lang": "en-US",
+  "keywords": [
+    "public information",
+    "consumer education",
+    "accessibility"
+  ],
+  "source_repository": "https://github.com/egohygiene/beacon",
+  "source_revision": "main",
+  "contact": "Beacon repository maintainers",
+  "reference-section-title": "References"
+}

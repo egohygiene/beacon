@@ -1,0 +1,30 @@
+% One magazine layout override. The existing build supplies theme and geometry.
+\renewenvironment{BeaconOpenerPage}[4]{%
+  \BeaconCanvas{BeaconSurface}
+  \noindent\begin{minipage}[t][\dimexpr\textheight-\baselineskip\relax][t]{\linewidth}
+  \raggedright\color{BeaconPrimary}
+  {\fontsize{22}{26}\selectfont\bfseries #1\hfill #4/6\par}
+  \vspace{0.34in}
+  \begin{center}\begin{tikzpicture}[x=1in,y=1.15in]
+    \fill[BeaconPrimary,rounded corners=16pt] (-2.75,-1.48) rectangle (2.75,1.48);
+    \foreach \i in {1,...,6}{
+      \pgfmathsetmacro{\x}{(\i-3.5)*0.83}
+      \pgfmathsetmacro{\y}{0.53*sin(60*\i+#4*60)}
+      \draw[white!65,line width=1.6pt] (\x,-1) -- (\x,\y);
+      \ifnum\i=#4
+        \fill[BeaconHighlight] (\x,\y) circle (0.30);
+        \draw[white,line width=1.8pt] (\x,\y) circle (0.38);
+      \else
+        \fill[white!80] (\x,\y) circle (0.16);
+      \fi
+    }
+  \end{tikzpicture}\end{center}
+  {\rmfamily\fontsize{40}{44}\selectfont\bfseries #2\par}
+  \vspace{0.22in}
+  \fontsize{30}{36}\selectfont\color{BeaconInk}
+}{%
+  \par\vfill
+  {\fontsize{21}{25}\selectfont\bfseries\color{BeaconPrimary}FIELD NOTES\par}
+  \foreach \i in {1,...,3}{\vspace{0.25in}\hrule height 0.7pt}
+  \end{minipage}
+}

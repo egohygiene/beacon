@@ -1,0 +1,17 @@
+schema_version = 1
+
+[[sources]]
+id = "SRC-001"
+kind = "official-documentation"
+title = "935 CMR 500.000, section 500.140(6)"
+url = "https://masscannabiscontrol.com/document/935-cmr-500-000-adult-use-of-marijuana-effective-09-11-26-pdf/"
+accessed = "2026-12-26"
+citation_key = "ccc"
+
+[[sources]]
+id = "SRC-002"
+kind = "official-documentation"
+title = "New form available to request changes to cannabis regulations"
+url = "https://masscannabiscontrol.com/2026/04/new-form-available-to-request-changes-to-adult-and-medical-use-cannabis-regulations/"
+accessed = "2026-12-26"
+citation_key = "petition"
