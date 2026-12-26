@@ -72,6 +72,9 @@
 \newenvironment{CSLReferences}[2]
   {\setlength{\parindent}{0pt}%
    \ifodd #1\let\oldpar\par\def\par{\hangindent=\cslhangindent\oldpar}\fi
+   % Pandoc 3.1 emits bibitems in this paragraph-based environment.
+   % Preserve anchors without requiring a list for older plain entries.
+   \renewcommand{\bibitem}[2][]{\par\phantomsection\label{##2}\ignorespaces}%
    \setlength{\parskip}{#2\baselineskip}}
   {}
 \newcommand{\CSLBlock}[1]{#1\hfill\break}

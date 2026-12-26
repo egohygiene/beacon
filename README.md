@@ -12,11 +12,11 @@ surface over them.
 
 ## Active profiles
 
-- `magazine`: structured digital, print, and accessible web magazines;
+- `magazine`: structured digital, print, and accessible web magazines, including the [phone preset](templates/magazine/manual/AGENTS.md);
 - `nih-nimh-rpg`: separately rendered NIH/NIMH grant attachments;
 - `publication-hub`: host-neutral publication catalogs and accessible static sites;
 - `research-paper`: PDF, accessible web, and arXiv-source research papers;
-- `technical-whitepaper`: evidence-led PDF and web whitepapers.
+- `technical-whitepaper`: evidence-led PDF and web whitepapers, including a [civic proposal example](examples/civic/README.md).
 
 Inspect the full registry in [`templates/README.md`](templates/README.md).
 

@@ -1,0 +1,19 @@
+schema_version = 1
+
+[[claims]]
+id = "CLM-001"
+statement = "Massachusetts retailers must make current educational materials available."
+status = "supported"
+section = "Evidence and claims"
+evidence_ids = ["SRC-001"]
+citation_keys = ["ccc"]
+limitations = "A legal requirement cannot measure comprehension."
+
+[[claims]]
+id = "CLM-002"
+statement = "Regulatory change petitions are accepted on a rolling basis."
+status = "supported"
+section = "Evidence and claims"
+evidence_ids = ["SRC-002"]
+citation_keys = ["petition"]
+limitations = "An informal discussion and a public comment have different procedures."

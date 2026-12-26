@@ -1,0 +1,38 @@
+{
+  "slug": "field-kit",
+  "edition": "01",
+  "audience": "First-time field observers",
+  "prompt": null,
+  "pages": [
+    {
+      "id": "look",
+      "title": "Look closer",
+      "body": "Pick a small patch of ground. What can you notice in five minutes?"
+    },
+    {
+      "id": "choose",
+      "title": "Choose a spot",
+      "body": "Find a safe place to stand. Leave plants and stones where they are."
+    },
+    {
+      "id": "trace",
+      "title": "Trace a shape",
+      "body": "Follow one outline with your eyes. Draw its curves from memory."
+    },
+    {
+      "id": "count",
+      "title": "Count repeats",
+      "body": "Look for a shape that appears twice. Mark each place on your sketch."
+    },
+    {
+      "id": "change",
+      "title": "Change the view",
+      "body": "Take a step to the side. Which details disappear from sight?"
+    },
+    {
+      "id": "keep",
+      "title": "Keep a question",
+      "body": "Write one thing you saw and one thing you still want to learn."
+    }
+  ]
+}
